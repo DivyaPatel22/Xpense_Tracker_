@@ -1,4 +1,4 @@
-# Xpense Tracker v2.0 – Premium Finance Management
+# Xpense Tracker – Personal Finance Management
 
 A full-stack personal expense tracker with **PostgreSQL**, **Google OAuth**, and a clean **backend/frontend** separation.
 
